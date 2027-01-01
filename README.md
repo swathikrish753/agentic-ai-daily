@@ -43,6 +43,8 @@ Each day = one small, runnable program + the intuition behind it.
 | 05  | Structured output | force the brain to reply in **clean JSON** — parse, don't guess |
 | 06  | Memory (short + long term) | model is **stateless**; short-term = resent history, long-term = persisted to disk |
 | 07  | Planning | decompose a big goal into ordered steps — **plan-and-execute** |
+| 08  | RAG: keyword retrieval — *Part 1* | **retrieve** the best-matching runbook by words (TF-IDF), paste it into the prompt, let the LLM answer |
+| 08  | RAG: search by meaning (embeddings) — *Part 2* | text → **numbers**; close numbers = close meaning; a "too far" cutoff says *I don't know* |
 | 09  | Guardrails & approval gates | safe actions run, risky ones **wait for a human yes**, unknown ones are blocked |
 | 10  | MCP: tools over a standard plug — *Part 1* | a **server** has the tools, a **client** lists and calls them over one standard protocol |
 | 10  | MCP: the AI picks the tool — *Part 2* | list the server's tools as a menu; the **LLM picks**, the client calls it |
@@ -56,7 +58,7 @@ Each day = one small, runnable program + the intuition behind it.
 - [x] Structured output — reliable JSON instead of fuzzy text
 - [x] Memory — short-term (context window) vs. long-term (persisted + re-injected)
 - [x] Planning — breaking a big goal into steps
-- [ ] RAG — giving the agent knowledge it wasn't trained on
+- [x] RAG — giving the agent knowledge it wasn't trained on
 - [x] Guardrails & approval gates — safe autonomous action
 - [x] MCP — the Model Context Protocol for wiring up tools
 - [ ] Multi-agent, evaluation, observability — the real-world layer
