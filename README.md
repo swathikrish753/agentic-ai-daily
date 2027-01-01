@@ -43,6 +43,7 @@ Each day = one small, runnable program + the intuition behind it.
 | 05  | Structured output | force the brain to reply in **clean JSON** — parse, don't guess |
 | 06  | Memory (short + long term) | model is **stateless**; short-term = resent history, long-term = persisted to disk |
 | 07  | Planning | decompose a big goal into ordered steps — **plan-and-execute** |
+| 11  | Multi-agent orchestration (Looker + Fixer) — *Part 1* | small specialist agents, one brain; a **boss** passes one agent's output to the next |
 
 *…updated daily.*
 
@@ -55,6 +56,7 @@ Each day = one small, runnable program + the intuition behind it.
 - [ ] RAG — giving the agent knowledge it wasn't trained on
 - [ ] Guardrails & approval gates — safe autonomous action
 - [ ] MCP, multi-agent, evaluation, observability — the real-world layer
+  - [ ] Multi-agent orchestration — Part 1 ✅ (Looker + Fixer), Part 2 next
 
 ## ▶️ Run it locally
 
